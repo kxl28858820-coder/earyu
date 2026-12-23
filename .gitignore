@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+dist/
+out30/
+*.log
+config.json
+profile.json
